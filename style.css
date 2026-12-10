@@ -1,0 +1,49 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f1e6;color:#293d30;font-family:"Cormorant Garamond",Georgia,serif;text-align:center}button,a{font:inherit}.cover{min-height:100svh;padding:22px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#fffdf5 0,#f6f1e6 68%,#eee5d3 100%)}.cover-frame{width:min(100%,560px);min-height:calc(100svh - 44px);border:1px solid #b2945a;outline:1px solid #b2945a;outline-offset:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:55px 24px;position:relative;z-index:1}.ornament{color:#ad8d50;font-size:22px;letter-spacing:7px;margin-bottom:30px}.eyebrow{font:500 10px/1.6 Montserrat,sans-serif;letter-spacing:3px;color:#9b7c45}.cover h1{font:400 clamp(54px,11vw,82px)/1.1 "Great Vibes",cursive;color:#294532;margin:24px 0 12px}.cover h1 i{font:400 30px "Cormorant Garamond";color:#b18e4e}.cover-date{font:500 13px Montserrat,sans-serif;letter-spacing:4px}.floral-rule{width:150px;border-top:1px solid #b2945a;margin:26px auto 22px;color:#b2945a}.floral-rule span{position:relative;top:-14px;background:#f8f4e9;padding:0 12px;font-size:22px}.cover-note{font-size:20px;line-height:1.5;color:#5c6254}.open-invite{border:1px solid #b2945a;background:#fffaf0;color:#41523e;padding:10px 18px 10px 10px;border-radius:40px;display:flex;align-items:center;gap:13px;margin-top:22px;cursor:pointer;box-shadow:0 8px 28px #77613b18;transition:.25s}.open-invite:hover{transform:translateY(-3px)}.open-invite>span:last-child{font:500 10px Montserrat,sans-serif;letter-spacing:1px}.seal{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#294532;color:#f7f0df;font:18px "Great Vibes"}.seal span{font:10px "Cormorant Garamond"}.scroll-hint{font:9px Montserrat,sans-serif;letter-spacing:2px;color:#9b7c45;margin-top:42px}.cover-botanical{position:absolute;color:#d4c49f;opacity:.42;font-size:210px;line-height:1;pointer-events:none}.botanical-left{left:-36px;bottom:2%;transform:rotate(-35deg)}.botanical-right{right:-36px;top:2%;transform:rotate(145deg)}.section{padding:100px 22px;max-width:850px;margin:auto}.intro blockquote{max-width:590px;margin:30px auto;font-size:clamp(22px,4vw,30px);line-height:1.4;font-style:italic;color:#59604f}.intro blockquote small{display:block;font:500 9px Montserrat,sans-serif;letter-spacing:2px;margin-top:15px;color:#a28652}.divider{color:#b2945a;font-size:24px;margin:38px}.body-copy{font-size:21px;line-height:1.55;color:#59604f}.names{margin:30px 0 22px}.names h2,.closing h2{font:400 clamp(58px,10vw,78px)/.95 "Great Vibes",cursive;margin:12px;color:#294532}.ampersand{font:italic 25px "Cormorant Garamond";color:#b2945a}.family-copy{font-size:18px;line-height:1.55;color:#465440;margin:22px auto}.family-copy strong{font-weight:600}.family-copy span{font-size:16px;color:#777667}.tiny-flower{color:#b2945a;font-size:25px;margin:30px}.closing-line{font-style:italic;font-size:20px;color:#8b754c;margin-top:42px}.date-section{background:#eae4d5;max-width:none;padding:90px 22px}.date-card{max-width:480px;margin:35px auto 55px;border-top:1px solid #b2945a;border-bottom:1px solid #b2945a;padding:28px 8px 22px}.month,.year{font:500 12px Montserrat,sans-serif;letter-spacing:5px}.date-grid{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:16px 0}.date-grid span{font:500 10px Montserrat,sans-serif;letter-spacing:2px;border-top:1px solid #b2945a;border-bottom:1px solid #b2945a;padding:12px 0}.date-grid strong{font:500 82px "Cormorant Garamond";line-height:1;color:#294532}.date-section h3{font:italic 26px "Cormorant Garamond";font-weight:400}.countdown{display:flex;align-items:center;justify-content:center;gap:clamp(9px,3vw,24px);margin:28px auto}.countdown div{display:flex;flex-direction:column;gap:6px;min-width:48px}.countdown strong{font:500 clamp(25px,5vw,38px) "Cormorant Garamond"}.countdown span{font:9px Montserrat,sans-serif;letter-spacing:1px;color:#88744f}.countdown>b{font-size:22px;color:#b2945a;font-weight:400}.text-link,.back-top{font:500 10px Montserrat,sans-serif;letter-spacing:2px;color:#596448;text-decoration:none;border-bottom:1px solid #b2945a;padding-bottom:7px}.venue h2{font:400 55px "Great Vibes";margin:12px 0 35px}.venue-card{max-width:500px;margin:auto;padding:42px 24px;border:1px solid #c6b48d;background:#fbf8ef;box-shadow:0 12px 35px #443b2410}.venue-icon{font-size:34px;color:#b2945a}.venue-card h3{font:500 29px/1.15 "Cormorant Garamond";margin:12px 0 4px}.venue-card p:not(.eyebrow){font-size:18px;color:#777667;margin:5px}.venue-line{width:55px;border-top:1px solid #b2945a;margin:30px auto}.venue-time{padding-top:24px!important;font-size:15px!important}.map-button{display:inline-block;margin-top:24px;background:#294532;color:#fff9e9;text-decoration:none;padding:15px 22px;font:500 9px Montserrat,sans-serif;letter-spacing:1.5px}.closing{padding-top:110px;padding-bottom:100px}.closing-ornament{font-size:26px;color:#b2945a;margin-bottom:30px}.closing h2{font-size:clamp(56px,9vw,75px);line-height:1.05;margin:22px}.closing>p:not(.eyebrow){max-width:480px;margin:22px auto;font-size:21px;line-height:1.5;color:#626956}.closing-sign{font-style:italic!important}.closing-sign span{font:44px "Great Vibes";color:#294532}.back-top{display:inline-block;margin-top:25px}footer{padding:22px;font:9px Montserrat,sans-serif;letter-spacing:2px;color:#9a875e;border-top:1px solid #e6dcc7}.music-toggle{position:fixed;z-index:10;right:18px;top:18px;border:1px solid #b2945a;border-radius:30px;background:#fbf8ef;color:#294532;padding:9px 13px;cursor:pointer;box-shadow:0 4px 18px #00000010}.music-toggle span{font:9px Montserrat,sans-serif;letter-spacing:1px}.music-toggle.playing{background:#294532;color:#fff9e9}.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}@media(max-width:520px){.section{padding:75px 20px}.cover-frame{padding:45px 18px}.cover-botanical{font-size:130px}.family-copy{font-size:16px}.family-copy span{font-size:14px}.countdown{gap:8px}.countdown div{min-width:42px}.date-grid strong{font-size:68px}.date-grid span{font-size:8px;letter-spacing:1px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+.cousins-wishes{max-width:520px;margin:58px auto 8px;padding:30px 18px 26px;border-top:1px solid #c6b48d;border-bottom:1px solid #c6b48d;background:#fbf8ef80}
+.cousins-wishes .tiny-flower{margin:0 0 14px}
+.cousins-wishes h3{font:italic 27px "Cormorant Garamond";font-weight:400;color:#596448;margin:10px 0 22px}
+.cousin-names{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;max-width:360px;margin:0 auto}
+.cousin-names span{font:400 27px "Great Vibes";color:#294532;padding:7px 4px;border-bottom:1px solid #e1d5bd}
+.cousins-wishes .cousin-note{font-size:16px!important;font-style:italic;margin:20px auto 0!important;color:#8b754c!important}
+
+.compliments{max-width:520px;margin:58px auto 0;padding:30px 18px 24px;border-top:1px solid #c6b48d;border-bottom:1px solid #c6b48d}
+.compliments-flourish{font-size:22px;color:#b2945a;margin-bottom:18px}
+.compliments h3{font:italic 25px "Cormorant Garamond";font-weight:400;color:#59604f;margin:12px 0 22px}
+.cousin-names{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;max-width:390px;margin:0 auto}
+.cousin-names span{font:500 17px "Cormorant Garamond";color:#294532;padding:5px 2px;border-bottom:1px solid #e2d8c4}
+@media(min-width:560px){.cousin-names{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+
+.groom-parents{margin-top:28px;margin-bottom:18px}
+.groom-parents span{display:inline-block;margin-top:4px}
+
+/* Compact cousins' best-wishes list */
+.cousin-names{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px 12px;max-width:430px}
+.cousin-names span{font:400 15px "Cormorant Garamond";padding:2px 1px;border-bottom:0}
+@media(max-width:520px){.cousin-names{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 10px}}
+.venue-description{max-width:390px;margin:18px auto 0!important;font-size:18px!important;line-height:1.5;color:#59604f!important}
+
+.venue-transition{margin-top:22px!important;margin-bottom:8px!important}
+.venue-subtitle{font-family:"Cormorant Garamond",serif;font-size:19px;margin:0 auto 5px}
+
+/* Single-line, compact cousins' names */
+.cousin-names{
+  display:flex;
+  flex-wrap:nowrap;
+  justify-content:center;
+  align-items:center;
+  gap:clamp(8px, 2vw, 22px);
+  max-width:100%;
+  width:100%;
+  margin-left:auto;
+  margin-right:auto;
+}
+.cousin-names span{
+  white-space:nowrap;
+  font-size:14px;
+  padding:0;
+}
+@media(max-width:520px){
+  .cousin-names{gap:clamp(5px, 1.8vw, 10px)}
+  .cousin-names span{font-size:12px}
+}
