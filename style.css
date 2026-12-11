@@ -140,3 +140,49 @@
   .intro:before,.venue:after{font-size:58px}
   .closing:before{font-size:64px}
 }
+
+
+/* Watercolour floral redesign inspired by the supplied invitation reference.
+   Replaces the earlier geometric flower motifs with layered peonies, roses
+   and eucalyptus in blush, peach, ivory and muted sage. */
+.cover-frame:before,.cover-frame:after{
+  content:"";
+  position:absolute;
+  z-index:2;
+  pointer-events:none;
+  width:clamp(132px,27vw,205px);
+  height:clamp(150px,31vw,235px);
+  opacity:.96;
+  background:url("assets/watercolor-floral-corner.svg") center/contain no-repeat;
+  filter:drop-shadow(0 3px 4px rgba(90,70,48,.10));
+}
+.cover-frame:before{
+  top:-12px;left:-12px;
+  transform:rotate(-8deg);
+}
+.cover-frame:after{
+  right:-12px;bottom:-12px;
+  transform:rotate(172deg);
+}
+.cover-botanical{display:none}
+.intro:before,.venue:after,.closing:before{
+  content:"";
+  width:112px;height:130px;
+  background:url("assets/watercolor-floral-corner.svg") center/contain no-repeat;
+  opacity:.34;
+  text-shadow:none;
+  font-size:0;
+}
+.intro:before{top:12px;right:0;transform:rotate(18deg)}
+.venue:after{bottom:8px;left:0;transform:rotate(188deg)}
+.closing:before{top:10px;right:0;transform:rotate(18deg)}
+.date-card:after,.venue-card:after{display:none}
+.tiny-flower,.floral-rule,.closing-ornament,.compliments-flourish{color:#ad8d50}
+@media(max-width:520px){
+  .cover-frame:before,.cover-frame:after{
+    width:112px;height:132px;opacity:.92;
+  }
+  .cover-frame:before{top:-7px;left:-7px}
+  .cover-frame:after{right:-7px;bottom:-7px}
+  .intro:before,.venue:after,.closing:before{width:76px;height:92px;opacity:.26}
+}
