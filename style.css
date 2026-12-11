@@ -47,3 +47,96 @@
   .cousin-names{gap:clamp(5px, 1.8vw, 10px)}
   .cousin-names span{font-size:12px}
 }
+
+
+/* Soft lavender and white floral accents */
+:root{--flower-lavender:#c8b8df;--flower-lilac:#e7def1;--flower-white:#fffdfb}
+.cover-frame{position:relative;isolation:isolate}
+.cover-frame:before,.cover-frame:after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;width:116px;height:116px;opacity:.58;
+  background:
+    radial-gradient(ellipse 17px 31px at 50% 16%,var(--flower-white) 72%,transparent 75%),
+    radial-gradient(ellipse 17px 31px at 50% 84%,var(--flower-lilac) 72%,transparent 75%),
+    radial-gradient(ellipse 31px 17px at 16% 50%,var(--flower-lavender) 72%,transparent 75%),
+    radial-gradient(ellipse 31px 17px at 84% 50%,var(--flower-white) 72%,transparent 75%),
+    radial-gradient(circle at 50% 50%,#b49acb 0 7px,transparent 8px);
+}
+.cover-frame:before{top:5%;left:2%;transform:rotate(-18deg)}
+.cover-frame:after{right:2%;bottom:5%;transform:rotate(22deg)}
+.intro,.date-section,.venue,.closing{position:relative;isolation:isolate}
+.intro:before,.venue:after,.closing:before{
+  content:"❀";position:absolute;z-index:-1;pointer-events:none;color:var(--flower-lavender);
+  opacity:.42;font-family:Georgia,serif;font-size:76px;line-height:1;
+}
+.intro:before{top:22px;right:clamp(12px,7vw,90px);transform:rotate(18deg)}
+.venue:after{bottom:26px;left:clamp(12px,7vw,90px);transform:rotate(-18deg)}
+.closing:before{top:28px;right:clamp(12px,8vw,100px);font-size:88px;opacity:.35}
+.date-card,.venue-card{position:relative;overflow:hidden}
+.date-card:after,.venue-card:after{
+  content:"";position:absolute;right:-19px;top:-19px;width:82px;height:82px;border-radius:50%;
+  pointer-events:none;opacity:.7;
+  background:
+    radial-gradient(ellipse 12px 23px at 50% 12%,#fff 70%,transparent 74%),
+    radial-gradient(ellipse 12px 23px at 50% 88%,#e7def1 70%,transparent 74%),
+    radial-gradient(ellipse 23px 12px at 12% 50%,#d7c9e8 70%,transparent 74%),
+    radial-gradient(ellipse 23px 12px at 88% 50%,#fff 70%,transparent 74%),
+    radial-gradient(circle at 50% 50%,#b49acb 0 5px,transparent 6px);
+}
+.tiny-flower,.floral-rule,.closing-ornament,.compliments-flourish{color:#aa96c4}
+@media(max-width:520px){
+ .cover-frame:before,.cover-frame:after{width:76px;height:76px;opacity:.45}
+ .intro:before,.venue:after{font-size:54px}
+ .closing:before{font-size:60px}
+}
+
+
+/* Richer botanical florals in the invitation's original ivory, antique-gold
+   and sage-green palette. These override the earlier lavender accents. */
+:root{
+  --flower-gold:#b2945a;
+  --flower-gold-light:#d7c49a;
+  --flower-sage:#8e9a7a;
+  --flower-sage-light:#c1c7ae;
+  --flower-ivory:#fffaf0;
+}
+.cover-frame:before,.cover-frame:after{
+  width:148px;height:148px;opacity:.82;
+  background:
+    radial-gradient(ellipse 15px 42px at 50% 18%,#fffaf0 70%,transparent 73%),
+    radial-gradient(ellipse 15px 42px at 50% 82%,#e8dfc9 70%,transparent 73%),
+    radial-gradient(ellipse 42px 15px at 18% 50%,#d7c49a 70%,transparent 73%),
+    radial-gradient(ellipse 42px 15px at 82% 50%,#fffaf0 70%,transparent 73%),
+    radial-gradient(ellipse 14px 37px at 27% 27%,#c1c7ae 68%,transparent 73%),
+    radial-gradient(ellipse 14px 37px at 73% 73%,#c1c7ae 68%,transparent 73%),
+    radial-gradient(ellipse 37px 14px at 73% 27%,#e8dfc9 68%,transparent 73%),
+    radial-gradient(ellipse 37px 14px at 27% 73%,#d7c49a 68%,transparent 73%),
+    radial-gradient(circle at 50% 50%,#ad8d50 0 8px,#d8c69f 9px 12px,transparent 13px);
+}
+.intro:before,.venue:after,.closing:before{
+  content:"✿";color:#b2945a;opacity:.52;
+  text-shadow:18px 20px 0 #aab397,-14px 30px 0 #d7c49a;
+  font-size:82px;
+}
+.intro:before{transform:rotate(-14deg)}
+.venue:after{transform:rotate(16deg)}
+.closing:before{color:#aab397;text-shadow:18px 18px 0 #d7c49a,-16px 28px 0 #b2945a}
+.date-card:after,.venue-card:after{
+  width:108px;height:108px;opacity:.9;
+  background:
+    radial-gradient(ellipse 13px 30px at 50% 13%,#fffaf0 70%,transparent 74%),
+    radial-gradient(ellipse 13px 30px at 50% 87%,#e8dfc9 70%,transparent 74%),
+    radial-gradient(ellipse 30px 13px at 13% 50%,#d7c49a 70%,transparent 74%),
+    radial-gradient(ellipse 30px 13px at 87% 50%,#fffaf0 70%,transparent 74%),
+    radial-gradient(ellipse 12px 27px at 27% 27%,#c1c7ae 68%,transparent 73%),
+    radial-gradient(ellipse 12px 27px at 73% 73%,#c1c7ae 68%,transparent 73%),
+    radial-gradient(ellipse 27px 12px at 73% 27%,#e8dfc9 68%,transparent 73%),
+    radial-gradient(ellipse 27px 12px at 27% 73%,#d7c49a 68%,transparent 73%),
+    radial-gradient(circle at 50% 50%,#ad8d50 0 6px,transparent 7px);
+}
+.tiny-flower,.floral-rule,.closing-ornament,.compliments-flourish{color:#ad8d50}
+.cover-botanical{color:#b2945a;opacity:.5}
+@media(max-width:520px){
+  .cover-frame:before,.cover-frame:after{width:94px;height:94px;opacity:.7}
+  .intro:before,.venue:after{font-size:58px}
+  .closing:before{font-size:64px}
+}
