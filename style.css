@@ -153,7 +153,7 @@
   width:clamp(132px,27vw,205px);
   height:clamp(150px,31vw,235px);
   opacity:.96;
-  background:url("assets/watercolor-floral-corner.svg") center/contain no-repeat;
+  background:url("assets/natural-watercolor-floral.png") center/contain no-repeat;
   filter:drop-shadow(0 3px 4px rgba(90,70,48,.10));
 }
 .cover-frame:before{
@@ -168,7 +168,7 @@
 .intro:before,.venue:after,.closing:before{
   content:"";
   width:112px;height:130px;
-  background:url("assets/watercolor-floral-corner.svg") center/contain no-repeat;
+  background:url("assets/natural-watercolor-floral.png") center/contain no-repeat;
   opacity:.34;
   text-shadow:none;
   font-size:0;
@@ -185,4 +185,108 @@
   .cover-frame:before{top:-7px;left:-7px}
   .cover-frame:after{right:-7px;bottom:-7px}
   .intro:before,.venue:after,.closing:before{width:76px;height:92px;opacity:.26}
+}
+
+
+/* Natural watercolor flower artwork: real painted petal shapes and foliage */
+.cover-frame:before,.cover-frame:after{
+  width:clamp(160px,32vw,245px);
+  height:clamp(190px,38vw,290px);
+  opacity:.98;
+  background-position:top left;
+  background-size:contain;
+}
+.cover-frame:before{top:-8px;left:-10px;transform:rotate(-5deg)}
+.cover-frame:after{right:-10px;bottom:-8px;transform:rotate(175deg)}
+.intro:before,.venue:after,.closing:before{
+  width:118px;height:148px;opacity:.30;background-size:contain;
+  filter:saturate(.92);
+}
+@media(max-width:520px){
+  .cover-frame:before,.cover-frame:after{width:124px;height:158px;opacity:.96}
+  .intro:before,.venue:after,.closing:before{width:82px;height:105px;opacity:.22}
+}
+
+
+/* Final alignment refinement: keep both initials fully inside the seal
+   and give the watercolor corner sprays deliberate, balanced placement. */
+.open-invite{
+  gap:14px;
+  padding:9px 20px 9px 9px;
+  min-height:82px;
+}
+.seal{
+  width:64px;
+  height:64px;
+  min-width:64px;
+  flex:0 0 64px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  padding:0;
+  line-height:1;
+  background:#294532;
+  color:#f7f0df;
+}
+.seal .seal-initials{
+  display:flex;
+  align-items:baseline;
+  justify-content:center;
+  gap:1px;
+  width:100%;
+  white-space:nowrap;
+  font:500 20px/1 "Cormorant Garamond",Georgia,serif;
+  letter-spacing:-1px;
+  transform:translateY(-1px);
+}
+.seal .seal-amp{
+  display:inline;
+  font:400 13px/1 "Cormorant Garamond",Georgia,serif;
+  margin:0 1px;
+  color:#d9c79e;
+}
+.open-invite>span:last-child{
+  line-height:1.45;
+  white-space:nowrap;
+}
+.cover-frame:before,.cover-frame:after{
+  width:clamp(118px,23vw,188px);
+  height:clamp(150px,29vw,235px);
+  opacity:.94;
+  background-position:center;
+  background-size:contain;
+}
+.cover-frame:before{
+  top:-9px;
+  left:-9px;
+  transform:rotate(-7deg);
+}
+.cover-frame:after{
+  right:-9px;
+  bottom:-9px;
+  transform:rotate(173deg);
+}
+.intro:before,.venue:after,.closing:before{
+  width:clamp(72px,12vw,104px);
+  height:clamp(92px,16vw,132px);
+  opacity:.22;
+}
+.intro:before{top:18px;right:8px;transform:rotate(12deg)}
+.venue:after{bottom:14px;left:8px;transform:rotate(190deg)}
+.closing:before{top:14px;right:8px;transform:rotate(12deg)}
+@media(max-width:520px){
+  .open-invite{min-height:70px;gap:10px;padding:7px 14px 7px 7px}
+  .seal{width:54px;height:54px;min-width:54px;flex-basis:54px}
+  .seal .seal-initials{font-size:18px}
+  .seal .seal-amp{font-size:12px}
+  .open-invite>span:last-child{font-size:9px;letter-spacing:.7px}
+  .cover-frame:before,.cover-frame:after{
+    width:clamp(96px,29vw,132px);
+    height:clamp(124px,37vw,166px);
+  }
+  .cover-frame:before{top:-6px;left:-6px}
+  .cover-frame:after{right:-6px;bottom:-6px}
+  .intro:before,.venue:after,.closing:before{width:70px;height:90px;opacity:.18}
 }
