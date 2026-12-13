@@ -9,4 +9,35 @@ const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isInte
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 document.getElementById("openInvite").addEventListener("click",()=>document.getElementById("invitation").scrollIntoView({behavior:"smooth"}));
 const audio=document.getElementById("bgMusic"),btn=document.getElementById("musicToggle");
-btn.addEventListener("click",async()=>{if(audio.paused){try{await audio.play();btn.classList.add("playing");btn.innerHTML="♫ <span>Playing</span>"}catch(e){btn.innerHTML="♫ <span>Add music file</span>"}}else{audio.pause();btn.classList.remove("playing");btn.innerHTML="♫ <span>Music</span>"}});
+function setMusicState(playing){
+  btn.classList.toggle("playing",playing);
+  btn.innerHTML=playing ? '♫ <span>Playing</span>' : '♫ <span>Music</span>';
+  btn.setAttribute("aria-label",playing ? "Pause background music" : "Play background music");
+}
+async function startMusic(){
+  try{
+    await audio.play();
+    setMusicState(true);
+    return true;
+  }catch(error){
+    // Browsers commonly block sound until the visitor interacts with the page.
+    setMusicState(false);
+    return false;
+  }
+}
+// Try to start as soon as the invitation opens. If autoplay is blocked,
+// start at the first visitor interaction (including the invitation-opening tap).
+window.addEventListener("load",()=>{ startMusic(); });
+let musicGestureHandled=false;
+async function startAfterGesture(){
+  if(musicGestureHandled || !audio.paused) return;
+  musicGestureHandled=true;
+  await startMusic();
+}
+["pointerdown","touchstart","keydown"].forEach(eventName=>{
+  document.addEventListener(eventName,startAfterGesture,{once:true,passive:true});
+});
+btn.addEventListener("click",async()=>{
+  if(audio.paused){ await startMusic(); }
+  else{ audio.pause(); setMusicState(false); }
+});
